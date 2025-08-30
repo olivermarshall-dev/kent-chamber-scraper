@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# CSV files (keep only the main ones)
+kent_temp_*.csv
+kent_progress_*_partial.csv
+kent_partial_*.csv
+
+# Chrome driver logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+temp_*.csv
+emergency_backup.csv
